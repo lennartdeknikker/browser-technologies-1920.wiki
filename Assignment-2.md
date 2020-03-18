@@ -14,3 +14,11 @@ This wireflow shows the main structure for this application and what features wi
 #### pleasurable
 - This layer shows in text what changes would make working with this application more pleasurable.
 ![wireflow](https://github.com/lennartdeknikker/browser-technologies-1920/blob/master/wiki-resources/week%202/wireflow.png)
+
+## Features (browser technologies)
+### Feature 1
+#### supported by
+
+## Possible accessibility issues
+
+## About applying Progressive enhancement and feature detection
