@@ -4,6 +4,9 @@ Users must be able to create a new poll, by supplying a question or statement an
 ## Context
 The application will be used during classes where all participants are in the same room.
 
+## First Sketch
+![wireflow](https://github.com/lennartdeknikker/browser-technologies-1920/blob/master/wiki-resources/week%202/sketch.jpeg)
+
 ## Wireflow
 This wireflow shows the main structure for this application and what features will or could be introduced.
 ### Layers
