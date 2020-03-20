@@ -18,6 +18,20 @@ This wireflow shows the main structure for this application and what features wi
 - This layer shows in text what changes would make working with this application more pleasurable.
 ![wireflow](https://github.com/lennartdeknikker/browser-technologies-1920/blob/master/wiki-resources/week%202/wireflow.png)
 
+## Code
+### Server
+The server handles all the logic for this application. It creates polls, and saves the details and the amount of votes in a Mongo database. I defined several routes to handle requests for poll results, creating polls, closing polls and voting.
+### Client
+As of now, the client doesn't handle any JavaScript; sends data to the server by using HTML forms. This way it will be accessible for almost any browser. I added just two lines of css to get different form fields to start on new lines. 
+
+## Feedback 
+### Input fields
+I would like to get feedback on the way of showing input fields on new lines. Would it be better to use `<br />` elements? Or should I just use the css `display` property since `display: block;` and `display: inline-block;` are widely supported?
+
+
+
+
+/////////////
 ## Features (browser technologies)
 ### Feature 1
 #### supported by
