@@ -22,7 +22,10 @@ This wireflow shows the main structure for this application and what features wi
 ### Server
 The server handles all the logic for this application. It creates polls, and saves the details and the amount of votes in a Mongo database. I defined several routes to handle requests for poll results, creating polls, closing polls and voting.
 ### Client
-As of now, the client doesn't handle any JavaScript; sends data to the server by using HTML forms. This way it will be accessible for almost any browser. I added just two lines of css to get different form fields to start on new lines. 
+As of now, the client doesn't handle any JavaScript; sends data to the server by using HTML forms. This way it will be accessible for almost any browser. I added just two lines of css to get different form fields to start on new lines, since that makes it more readable for now.
+
+## Next steps
+I can now start to add CSS to make it all look better and add fallbacks for properties that are not supported by all browsers. When the CSS is then finished, I will add some JavaScript to make the application easier to use, as is shown in the wireflow above.
 
 ## Feedback 
 ### Input fields
