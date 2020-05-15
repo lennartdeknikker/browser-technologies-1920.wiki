@@ -8,13 +8,13 @@
 - [Everyone has JavaScript][Everyone has JavaScript]
 - [The Web I want][The Web I want]
 
-## De Opdracht
+## De opdracht & Uitwerking
 - [Use case & oplossing][Use case & oplossing]
 - [Wireflow & Schetsen][Wireflow & Schetsen]
 - [Features][Features]
 - [Toegankelijkheid][Toegankelijkheid]
 
-## Toepassingen
+## Aanvullende uitleg
 - [Progressive Enhancement (PE)][Progressive Enhancement (PE)]
 - [Feature Detection][Feature Detection]
 
