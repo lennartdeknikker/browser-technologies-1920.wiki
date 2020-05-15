@@ -1,0 +1,1 @@
+Pas Progressive enhancement toe op een bestaande app/website. Check de site op de 8 features van opdracht 1.1 en verbeter de code waar mogelijk. Test de site op het Device Lab en laat de site voorlezen door een screenreader. Beschrijf de problemen die je hebt gevonden, hoe je die hebt opgelost, of hoe je dit zou oplossen (met todo’s) als je genoeg tijd en budget zou hebben.
