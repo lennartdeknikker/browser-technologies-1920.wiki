@@ -27,3 +27,10 @@ Tot nog toe is daar nog geen goede oplossing voor. [(2)](https://www.theguardian
 ## 6. Javascript volledig uit
 **Browsen met JavaScript gewoon helemaal uit; waarom niet? Hoe makkelijk is dit voor eindgebruikers zelf in te stellen? Doen mensen dit ook echt? Is het Web überhaupt nog bruikbaar dan? Wat vind jij zelf? Waar leg je de grens van wat nog acceptabel is en wat niet? Hoe graag wil je je helemaal niet druk hoeven maken over deze vraag?**
 
+// impact op sites die je kent en normaal gebruikt. welke problemen? hoe testen? hoe verbeteren?
+
+### Onderzoek
+
+### Context
+
+
